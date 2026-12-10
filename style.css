@@ -1,0 +1,180 @@
+/* =========================================================
+   TROOP CLOSET INVENTORY - STYLES
+   Every page uses this one file. Change a color here and
+   it changes everywhere. Colors look like #ffd400 (hex)
+   or just a name like "white".
+   ========================================================= */
+
+
+/* ---------- Whole page ---------- */
+body {
+  font-family: Arial, sans-serif;
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 20px;
+  background: #f4f1ea;
+  color: #222;
+}
+
+h1 {
+  text-align: center;
+}
+
+.note {
+  text-align: center;
+  color: #555;
+}
+
+
+/* ---------- The closet (home page) ---------- */
+
+/* The brown frame that holds the left and right sides */
+.closet {
+  display: flex;          /* puts the two sides next to each other */
+  gap: 16px;
+  background: #8b5e3c;
+  padding: 16px;
+  border-radius: 8px;
+}
+
+/* One side of the closet (left or right) */
+.side {
+  flex: 1;
+  background: #d9b98c;
+  padding: 10px;
+  border-radius: 6px;
+}
+
+.side h2 {
+  margin: 0 0 8px 0;
+  text-align: center;
+  font-size: 1.1em;
+}
+
+/* One shelf. The thick bottom border is the shelf board. */
+.shelf {
+  background: #f0e2c8;
+  border-bottom: 8px solid #8b5e3c;
+  padding: 8px;
+  margin-bottom: 10px;
+  min-height: 90px;
+}
+
+.shelf-label {
+  display: block;
+  font-size: 0.8em;
+  font-weight: bold;
+  text-transform: uppercase;
+  color: #6b4a2f;
+  margin-bottom: 6px;
+}
+
+/* Holds the boxes that sit on a shelf */
+.shelf-boxes {
+  display: flex;
+  flex-wrap: wrap;   /* boxes drop to the next row if they don't fit */
+  gap: 8px;
+}
+
+
+/* ---------- The clickable boxes ---------- */
+
+/* Every box looks like this by default */
+.box {
+  display: block;
+  padding: 14px 12px;
+  min-width: 110px;
+  text-align: center;
+  border-radius: 6px;
+  text-decoration: none;   /* removes the link underline */
+  font-weight: bold;
+  color: #222;
+  background: white;
+  border: 3px solid #333;
+}
+
+/* Little lift when you hover over a box */
+.box:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Color types. Add one of these words to a box's class in
+   index.html, like:  class="box tub-yellow"                */
+.tub-yellow { background: #222;    color: #ffd400; border-color: #ffd400; }  /* black & yellow tub */
+.tub-gray   { background: #8a8f94; color: white; }                           /* gray tub */
+.tub-black  { background: #2b2b2b; color: white;   border-color: #d6224a; }  /* black tub w/ red latches */
+.cardboard  { background: #c9a074; }                                         /* cardboard box */
+.bag        { background: #333;    color: #eee;    border-style: dashed; }   /* bags and loose gear */
+
+
+/* ---------- Box pages (the page you see after clicking) ---------- */
+
+.back {
+  display: inline-block;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.location {
+  text-align: center;
+  color: #666;
+  margin-top: -10px;
+}
+
+/* The white "paper" that holds the item list */
+.contents {
+  background: white;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+  padding: 10px 20px;
+}
+
+.contents li {
+  margin: 6px 0;
+}
+
+
+/* ---------- Small screens (phones) ---------- */
+/* Stacks the left and right sides on top of each other */
+@media (max-width: 700px) {
+  .closet {
+    flex-direction: column;
+  }
+}
+
+
+/* ---------- Edit buttons (added by script.js) ---------- */
+
+.toolbar {
+  display: flex;
+  gap: 8px;
+  flex-wrap: wrap;
+  margin-bottom: 8px;
+}
+
+.toolbar button {
+  padding: 8px 14px;
+  font-size: 1em;
+  border: 2px solid #333;
+  border-radius: 6px;
+  background: white;
+  cursor: pointer;
+}
+
+.toolbar button:hover {
+  background: #ffd400;
+}
+
+.status {
+  color: #666;
+  font-size: 0.9em;
+  min-height: 1.2em;
+  margin: 4px 0;
+}
+
+/* Highlight the list while you are editing it */
+.contents.editing {
+  outline: 3px solid #ffd400;
+  background: #fffdf0;
+}

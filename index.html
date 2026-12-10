@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Troop Closet Inventory</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Troop Closet Inventory</h1>
+  <p class="note">Click a box to see contents.</p>
+
+  <!--
+    HOW TO ADD A NEW BOX
+    1. Copy template.html, rename it (example: camping-stoves.html)
+    2. Copy one of the <a class="box"...> lines below onto the shelf it sits on
+    3. Change href="..." to your new file name and change the text
+    Colors: tub-yellow, tub-gray, tub-black, cardboard, bag (see style.css)
+  -->
+
+  <div class="closet">
+
+    <!-- ================= LEFT SIDE ================= -->
+    <div class="side">
+      <h2>LEFT SIDE</h2>
+
+      <div class="shelf">
+        <span class="shelf-label">Top shelf</span>
+        <div class="shelf-boxes">
+          <a class="box cardboard" href="lodge-flaps.html">Lodge Flaps Box</a>
+          <a class="box cardboard" href="csp.html">CSP Box</a>
+        </div>
+      </div>
+
+      <div class="shelf">
+        <span class="shelf-label">Middle shelf</span>
+        <div class="shelf-boxes">
+          <a class="box tub-gray"  href="clothing-merch.html">Gray Tub<br>Clothing / Merch</a>
+          <a class="box tub-black" href="pwd-black-clear.html">Black/Clear Tub<br>Pinewood Derby</a>
+          <a class="box cardboard" href="tripod.html">Tripod Box</a>
+        </div>
+      </div>
+
+      <div class="shelf">
+        <span class="shelf-label">Bottom shelf</span>
+        <div class="shelf-boxes">
+          <a class="box bag" href="large-tent.html">Large Tent</a>
+        </div>
+      </div>
+    </div>
+
+    <!-- ================= RIGHT SIDE ================= -->
+    <div class="side">
+      <h2>RIGHT SIDE</h2>
+
+      <div class="shelf">
+        <span class="shelf-label">Top shelf</span>
+        <div class="shelf-boxes">
+          <a class="box cardboard" href="misc-pwd.html">Misc PWD Box</a>
+          <a class="box cardboard" href="shipping-labels.html">Shipping Label Box</a>
+          <a class="box cardboard" href="stickers.html">Stickers<br>(box + basket)</a>
+          <a class="box bag"       href="top-shelf-other.html">Other Top Shelf Items</a>
+        </div>
+      </div>
+
+      <div class="shelf">
+        <span class="shelf-label">Middle shelf</span>
+        <div class="shelf-boxes">
+          <a class="box tub-yellow" href="craft-supplies.html">Craft Supplies Tub<br>(top)</a>
+          <a class="box tub-yellow" href="advertisement.html">Advertisement Tub<br>(bottom)</a>
+        </div>
+      </div>
+
+      <div class="shelf">
+        <span class="shelf-label">Bottom shelf</span>
+        <div class="shelf-boxes">
+          <a class="box bag" href="tents.html">Tents (6)</a>
+          <a class="box bag" href="tonys-fan.html">Tony's Fan</a>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+</body>
+</html>
