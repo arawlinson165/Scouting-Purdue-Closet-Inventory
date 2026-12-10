@@ -142,39 +142,3 @@ h1 {
     flex-direction: column;
   }
 }
-
-
-/* ---------- Edit buttons (added by script.js) ---------- */
-
-.toolbar {
-  display: flex;
-  gap: 8px;
-  flex-wrap: wrap;
-  margin-bottom: 8px;
-}
-
-.toolbar button {
-  padding: 8px 14px;
-  font-size: 1em;
-  border: 2px solid #333;
-  border-radius: 6px;
-  background: white;
-  cursor: pointer;
-}
-
-.toolbar button:hover {
-  background: #ffd400;
-}
-
-.status {
-  color: #666;
-  font-size: 0.9em;
-  min-height: 1.2em;
-  margin: 4px 0;
-}
-
-/* Highlight the list while you are editing it */
-.contents.editing {
-  outline: 3px solid #ffd400;
-  background: #fffdf0;
-}
